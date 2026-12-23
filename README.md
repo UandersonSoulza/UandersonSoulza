@@ -2,13 +2,13 @@
 
 ### Desenvolvimento back-end com Python · Aplicações full stack e integração de APIs
 
-Sou **técnico em Desenvolvimento de Sistemas pelo SENAI** em Salvador, BA. Desenvolvo aplicações em **Python** com foco em regras de negócio, bancos de dados e integração entre sistemas.
+Sou **técnico em Desenvolvimento de Sistemas pelo SENAI Bahia**. Busco uma vaga júnior em **back-end com Python** e também tenho interesse em desenvolvimento full stack.
 
-Também desenvolvo projetos com **React e Node.js** e tenho experiência acadêmica com **Java e Spring Boot**. Busco oportunidades como **desenvolvedor back-end júnior ou full stack**, com preferência por back-end Python.
+Como freelancer, desenvolvi e publiquei uma aplicação web com **Node.js**, MySQL e Supabase. No SENAI, liderei a equipe do **Walk & Woof** e desenvolvi projetos com **Python e Flask** e **Java e Spring Boot**.
 
 Tenho interesse em **IA aplicada a sistemas e APIs**, especialmente em soluções para serviços financeiros e telecomunicações.
 
-📍 **Salvador, BA · Buscando oportunidades em São Paulo, com interesse em mudança de cidade.**
+📍 Moro em **Salvador, BA** e tenho interesse em me mudar para **São Paulo**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vamos_conversar-0A66C2?style=flat-square)](https://www.linkedin.com/in/uanderson-souza-pd8681/)
 [![Projetos](https://img.shields.io/badge/GitHub-C%C3%B3digo_e_documenta%C3%A7%C3%A3o-181717?style=flat-square&logo=github)](https://github.com/UandersonSoulza/Projetos-Destaque)
@@ -18,7 +18,7 @@ Tenho interesse em **IA aplicada a sistemas e APIs**, especialmente em soluçõe
 | Área | Tecnologias usadas nos meus projetos |
 | --- | --- |
 | Back-end | Python, Flask, Node.js, Java e Spring Boot |
-| Interfaces | React, React Native, HTML, CSS e JavaScript |
+| Interfaces | React, React Native, TypeScript, HTML, CSS e JavaScript |
 | Dados | MySQL e PostgreSQL/Supabase |
 | Ferramentas | Git, Maven e Expo |
 
@@ -26,34 +26,34 @@ Tenho interesse em **IA aplicada a sistemas e APIs**, especialmente em soluçõe
 
 ### Sistema de Consultas Médicas · Python e Flask
 
-Aplicação web para organizar pacientes, médicos, consultas e exames de uma clínica. Reúne autenticação, perfis de acesso e regras de agendamento, como impedir conflitos de horário para o mesmo médico.
+Desenvolvi uma aplicação web para organizar pacientes, médicos, consultas e exames. O sistema impede duas reservas para o mesmo médico no mesmo horário e controla o acesso às funções de acordo com o perfil do usuário.
 
-**Tecnologias:** Python · Flask · MySQL · Jinja2 · HTML/CSS/JavaScript
-
-**Detalhe técnico:** consultas SQL explícitas, com acesso a dados separado das rotas e das telas.
+Separei as consultas SQL ao **MySQL** das rotas do **Flask** e das telas em **Jinja2**.
 
 [Explorar código, telas e instruções de execução →](https://github.com/UandersonSoulza/Projetos-Destaque/tree/main/sistema-consultas-medicas)
 
-### Walk & Woof · TCC em equipe
+### Walk & Woof · TCC do SENAI Bahia
 
-Participei do desenvolvimento de um aplicativo Android que conecta tutores de pets e passeadores, com reservas, conversa, acompanhamento GPS e relatórios.
+Liderei uma equipe de cinco pessoas no desenvolvimento de um aplicativo Android que conecta tutores de cães e passeadores. Contribuí para o **back-end**, fiz pesquisas e organizei a documentação técnica.
 
-**Tecnologias:** React Native · Expo · TypeScript · Supabase/PostgreSQL
+Testamos o fluxo em dois celulares Android, da reserva à avaliação do passeio. O tutor pode combinar o encontro pelo chat, acompanhar o trajeto por GPS e receber um relatório com fotos. Apresentamos o aplicativo funcionando à banca.
 
-**Destaques do projeto:** integração com mapas, funções no servidor e integração com pagamentos em ambiente de teste.
+Usamos **React Native, Expo e TypeScript** no aplicativo e **Supabase e PostgreSQL** no back-end. O mapa usa MapLibre e LocationIQ. A integração com o Mercado Pago foi validada em ambiente de testes.
+
+### TKS Translation · Python e processamento de voz
+
+Projeto pessoal para Windows que gera legendas em português a partir de áudio em inglês e sintetiza em inglês as respostas faladas em português. O processamento de voz é local, com **faster-whisper** e **sherpa-onnx**.
+
+Testei o aplicativo com falas em inglês, identifiquei erros de transcrição e propus ajustes no reconhecimento de voz e na exibição das legendas.
 
 ### Controle de Estoque · Java e Spring Boot
 
-Sistema web para gerenciar produtos, categorias e movimentações de entrada e saída, com autenticação e histórico.
-
-**Tecnologias:** Java · Spring Boot · Thymeleaf · MySQL · Maven
-
-**Detalhe técnico:** organização em camadas Controller/Service/Repository; documentação com arquitetura, telas, execução e testes JUnit.
+Desenvolvi um sistema web com **Spring Boot, Thymeleaf e MySQL** para cadastrar produtos, organizar categorias e consultar o histórico de entradas e saídas. O repositório inclui a arquitetura em camadas, exemplos das telas e testes com **JUnit**.
 
 [Explorar código, telas e documentação →](https://github.com/UandersonSoulza/Projetos-Destaque/tree/main/controle-estoque-spring)
 
 <details>
-<summary>Mais um projeto: Gerenciador de Produtos Desktop</summary>
+<summary>Gerenciador de Produtos Desktop · Java Swing</summary>
 
 Aplicação em **Java Swing** com login e operações de cadastro, consulta, atualização e remoção de produtos, organizada no padrão MVC com camada DAO.
 
