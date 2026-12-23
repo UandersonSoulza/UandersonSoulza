@@ -2,7 +2,7 @@
 
 ### Desenvolvimento back-end com Python · Aplicações full stack e integração de APIs
 
-Sou estudante de **Desenvolvimento de Sistemas no SENAI**, em Salvador, BA. Meu foco é construir aplicações com **Python**, trabalhando com regras de negócio, bancos de dados e integração entre sistemas.
+Sou **técnico em Desenvolvimento de Sistemas pelo SENAI** em Salvador, BA. Desenvolvo aplicações em **Python** com foco em regras de negócio, bancos de dados e integração entre sistemas.
 
 Também desenvolvo projetos com **React e Node.js** e tenho experiência acadêmica com **Java e Spring Boot**. Busco oportunidades como **desenvolvedor back-end júnior ou full stack**, com preferência por back-end Python.
 
@@ -63,7 +63,7 @@ Aplicação em **Java Swing** com login e operações de cadastro, consulta, atu
 
 ## Formação e contato
 
-**Técnico em Desenvolvimento de Sistemas — SENAI · em andamento**  
+**Técnico em Desenvolvimento de Sistemas — SENAI · Concluído em dezembro de 2026**<br>
 Salvador, Bahia
 
 Para conversar sobre meus projetos ou oportunidades de desenvolvimento, entre em contato pelo [LinkedIn](https://www.linkedin.com/in/uanderson-souza-pd8681/).
